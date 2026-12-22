@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071d24">
+  <meta name="description" content="植物大战僵尸 · 晴空保卫战：8 大主题关卡、11 种植物、BOSS 战的纯 Canvas 像素风塔防小游戏。">
+  <title>植物大战僵尸 · 晴空保卫战</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='7' y='1' width='2' height='3' fill='%23ffcc3d'/%3E%3Crect x='7' y='12' width='2' height='3' fill='%232f8b3f'/%3E%3Crect x='1' y='7' width='3' height='2' fill='%23ffb52d'/%3E%3Crect x='12' y='7' width='3' height='2' fill='%23ffb52d'/%3E%3Crect x='3' y='3' width='3' height='3' fill='%23ffd447'/%3E%3Crect x='10' y='3' width='3' height='3' fill='%23ffd447'/%3E%3Crect x='3' y='10' width='3' height='3' fill='%23ffd447'/%3E%3Crect x='10' y='10' width='3' height='3' fill='%23ffd447'/%3E%3Crect x='5' y='5' width='6' height='6' fill='%239e5c25'/%3E%3Crect x='6' y='5' width='4' height='1' fill='%23c17a35'/%3E%3Crect x='6' y='8' width='1' height='1' fill='%2329190d'/%3E%3Crect x='9' y='8' width='1' height='1' fill='%2329190d'/%3E%3Crect x='7' y='10' width='2' height='1' fill='%2346240e'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <div class="game-shell" id="gameShell">
+      <canvas
+        id="gameCanvas"
+        width="1440"
+        height="810"
+        tabindex="0"
+        role="application"
+        aria-label="植物大战僵尸 · 晴空保卫战。点击开始冒险，选择八个主题关卡，使用十一种植物抵御僵尸与 BOSS。"
+      >
+        你的浏览器不支持 Canvas，请使用较新的 Chrome、Edge、Firefox 或 Safari。
+      </canvas>
+    </div>
+  </main>
+
+  <div class="rotate-hint" aria-hidden="true">↻ 横屏游玩，草坪更宽广</div>
+  <p id="srStatus" class="sr-only" aria-live="polite"></p>
+  <noscript>
+    <div class="noscript">本游戏需要启用 JavaScript 才能运行。</div>
+  </noscript>
+
+  <script src="js/sprites.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
